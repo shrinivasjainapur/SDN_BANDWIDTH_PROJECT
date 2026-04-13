@@ -1,0 +1,3 @@
+Single Topology: 13.5 Gbps
+Linear Topology: 13.0 Gbps 
+Tree Topology: 16.2 Gbps
